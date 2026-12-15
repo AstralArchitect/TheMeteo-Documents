@@ -207,7 +207,7 @@
         <h3>2. Short-Term Horizon (-12h to +60h): High-Resolution Convective Physics</h3>
         <h4>2.1. Why the AROME model?</h4>
         <p>Over mainland France and adjacent border regions, TheMeteo uses Météo-France's deterministic non-hydrostatic fine-mesh model <strong>AROME</strong> (0.025° ~ 2.5 km resolution). Unlike global hydrostatic models that parameterize convection with simplified formulas, AROME explicitly calculates vertical updrafts within convective storm cells, microphysics (ice, graupel, rain), and local thermal circulations (sea breezes, valley winds, nocturnal temperature inversions).</p>
-        <p>Outside the geographical domain of AROME, TheMeteo automatically falls back to ECMWF's global <strong>IFS Short Term</strong> model (0.25° ~ 25 km resolution).</p>
+        <p>Outside the geographical domain of AROME, TheMeteo automatically falls back to ECMWF's global <strong>IFS Short Term</strong> model (0.1° ~ 9 km resolution).</p>
 
         <h4>2.2. Which raw variables are downloaded?</h4>
         <p>Data is ingested during every operational model run from official Météo-France Open Data endpoints (S3 OVHcloud repository and data.gouv.fr) alongside the operational WCS API:</p>
@@ -235,7 +235,7 @@
 
         <h3>3. Medium-Term Horizon (Day 2 to Day 8 / H+36 to H+204): Ensemble Forecasting</h3>
         <h4>3.1. Why ensemble forecasting?</h4>
-        <p>Beyond 48 hours, atmospheric dynamics become acutely sensitive to minor initial condition uncertainties (the butterfly effect). Displaying a single deterministic trajectory at Day 5 gives a misleading illusion of precision while concealing severe alternative possibilities. The <strong>ECMWF IFS-ENS</strong> ensemble (51 members at 0.25° resolution: 50 perturbed simulations plus 1 unperturbed control simulation) samples the full spectrum of possible atmospheric evolutions.</p>
+        <p>Beyond 48 hours, atmospheric dynamics become acutely sensitive to minor initial condition uncertainties (the butterfly effect). Displaying a single deterministic trajectory at Day 5 gives a misleading illusion of precision while concealing severe alternative possibilities. The <strong>ECMWF IFS-ENS</strong> ensemble (51 members at 0.1° resolution: 50 perturbed simulations plus 1 unperturbed control simulation) samples the full spectrum of possible atmospheric evolutions.</p>
         <p>Instead of averaging away these scenarios, TheMeteo computes the complete statistical probability distribution for each meteorological parameter.</p>
 
         <h4>3.2. Which raw variables are downloaded?</h4>
